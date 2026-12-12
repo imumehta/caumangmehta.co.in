@@ -102,16 +102,14 @@ window.PROFILE = {
   speaking: [
     { date: "Nov 2026", title: "Hero to Superhero: Excel automation with VBA & Power Query", org: "Techsmart 2026: Data, Automation & AI · Jamnagar Branch of WIRC of ICAI", img: "img/techsmart-2026.jpg" },
     { date: "Jun 2026", title: "Virtual CFO", org: "Vision to Venture: A Mentorship Series for Chartered Accountants, Session I · Jamnagar Branch of WIRC of ICAI", img: "img/vision-to-venture-2026.webp" },
-    { date: "May 2026", title: "Excelenation Workshop: Excel ODBC & Financial Statements", org: "Faculty · Jamnagar Branch of WIRC of ICAI", img: "img/icai-faculty.jpg" },
-    { date: "2026", title: "Session for members", org: "Jamnagar Branch of WIRC of ICAI", img: "img/jamnagar-branch-talk.jpg" }
+    { date: "May 2026", title: "Excelenation Workshop: Excel ODBC & Financial Statements", org: "Faculty · Jamnagar Branch of WIRC of ICAI", img: "img/icai-faculty.jpg" }
   ],
 
   // ── Photo gallery (home page) ───────────────────────────────
   gallery: [
     { src: "img/icai-convocation-2026.jpg", caption: "ICAI Convocation, Ahmedabad · May 2026" },
     { src: "img/icai-faculty.jpg", caption: "Excelenation Workshop, Jamnagar Branch of WIRC of ICAI · May 2026" },
-    { src: "img/techsmart-2026.jpg", caption: "Techsmart 2026, Jamnagar Branch of WIRC of ICAI · Nov 2026" },
-    { src: "img/jamnagar-branch-talk.jpg", caption: "Session at Jamnagar Branch of WIRC of ICAI" }
+    { src: "img/techsmart-2026.jpg", caption: "Techsmart 2026, Jamnagar Branch of WIRC of ICAI · Nov 2026" }
   ],
 
   // ── Writing (LinkedIn) ──────────────────────────────────────
