@@ -26,7 +26,7 @@ window.PROFILE = {
     "I am a Chartered Accountant in Jamnagar and a Partner at BRS & Associates. My day-to-day work is audit, internal controls, taxation and advisory for businesses.",
     "I like technology as much as numbers. I work a lot in Excel, VBA and Power Query, use AI in my practice, and build small offline tools for CAs that I share for free. Out of curiosity I have also done short courses in ethical hacking and generative AI.",
     "I enjoy explaining what I learn, and have taken sessions for ICAI members and students on Excel, ODBC and automation.",
-    "I am studying law alongside practice. Away from work, it is usually football or the gym."
+    "I am studying law alongside practice, because good advice often sits where finance and law meet."
   ],
   signature: "Umang",
 
@@ -51,7 +51,7 @@ window.PROFILE = {
   ],
 
   topSkills: ["Statutory & Tax Audit", "Internal Financial Controls", "Risk Management", "Strategic Financial Management", "Working Capital Management", "GRC", "Excel, VBA & Automation", "AI in Practice"],
-  interests: ["Football", "Fitness", "Technology & AI", "Continuous learning"],
+  interests: ["Technology & AI", "Excel & automation", "Law", "Continuous learning"],
   languages: ["English", "Hindi", "Gujarati"],
   memberships: [
     { title: "Member", org: "The Institute of Chartered Accountants of India (ICAI)" }
