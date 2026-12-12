@@ -23,10 +23,10 @@ window.PROFILE = {
 
   // ── A note from me (home page, first person) ────────────────
   note: [
-    "I walked into BRS & Associates in 2015 as an article assistant. Through articleship, audit assistant and audit manager years, I grew with the firm, and today I am a Partner there. Few people get to grow up professionally in one place, and I am grateful for it.",
-    "Most of my work is audit, internal controls and advisory for businesses across manufacturing, logistics, petroleum transportation, healthcare, trading and the non-profit sector. What I enjoy most is the moment a number stops being a compliance figure and starts helping someone make a better decision.",
-    "Outside the office I am usually on a football pitch, at the gym, or figuring out how Excel, VBA and AI can take the drudgery out of a CA's day. I share what I learn freely, through sessions for fellow CAs and a few small tools.",
-    "I am now studying law alongside practice, because good advice sits where finance and law meet."
+    "I am a Chartered Accountant in Jamnagar and a Partner at BRS & Associates. My day-to-day work is audit, internal controls, taxation and advisory for businesses.",
+    "I like technology as much as numbers. I work a lot in Excel, VBA and Power Query, use AI in my practice, and build small offline tools for CAs that I share for free. Out of curiosity I have also done short courses in ethical hacking and generative AI.",
+    "I enjoy explaining what I learn, and have taken sessions for ICAI members and students on Excel, ODBC and automation.",
+    "I am studying law alongside practice. Away from work, it is usually football or the gym."
   ],
   signature: "Umang",
 
@@ -45,8 +45,8 @@ window.PROFILE = {
   milestones: [
     { year: "2026", text: "Became Partner at BRS & Associates, received my CA membership at the ICAI Convocation, and started an LL.B." },
     { year: "2026", text: "Conducted the Excelenation Workshop at the Jamnagar Branch of WIRC of ICAI, taught at Techsmart 2026, and began sharing free, offline tools for CAs." },
-    { year: "2019", text: "Became Audit Manager, leading statutory, internal and tax audits." },
-    { year: "2018", text: "Completed articleship and B.Com, and worked briefly with Sonecha & Amlani." },
+    { year: "2019", text: "Became Audit Manager, and completed the MyCaptain Ethical Hacking Workshop." },
+    { year: "2018", text: "Completed articleship and B.Com. Was part of the Students Research Team for the Seminar on 'Life Cycle of Company' at the Jamnagar Branch of WIRC of ICAI." },
     { year: "2015", text: "Joined BRS & Associates as an article assistant." }
   ],
 
@@ -89,7 +89,13 @@ window.PROFILE = {
     { title: "Microsoft Excel Certification", org: "Microsoft", dates: "Jul 2026" },
     { title: "Generative AI Mastermind", org: "Outskill", dates: "Jun 2026" },
     { title: "AI Tools Workshop", org: "Be10x", dates: "Jun 2026" },
-    { title: "Introduction to Generative AI", org: "Google", dates: "Jun 2026" }
+    { title: "Introduction to Generative AI", org: "Google", dates: "Jun 2026" },
+    { title: "Ethical Hacking Workshop", org: "MyCaptain", dates: "Aug 2019" }
+  ],
+
+  // ── Recognition (profile page) ──────────────────────────────
+  recognition: [
+    { title: "Epistle of Gratitude: Students Research Team, Seminar on 'Life Cycle of Company'", org: "Jamnagar Branch of WIRC of ICAI", dates: "Dec 2018" }
   ],
 
   // ── Speaking & teaching. Newest first. "img" is optional ────

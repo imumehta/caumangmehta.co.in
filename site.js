@@ -71,6 +71,7 @@
     <div class="list-item"><div><b>${esc(i.title)}</b><small>${esc(i.org)}</small></div>${i.dates ? `<span class="yr">${esc(i.dates)}</span>` : ""}</div>`).join("");
   set("education", rows(P.education));
   set("certs", rows(P.certifications));
+  set("recognition", rows(P.recognition));
   set("memberships", rows(P.memberships));
   set("languages", (P.languages || []).map((s) => `<span class="tag n">${esc(s)}</span>`).join(""));
   set("pfLinks", (P.socials || []).filter((s) => s.icon !== "email").map((s) =>
